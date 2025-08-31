@@ -1,0 +1,102 @@
+html {
+  height: 100%;
+  width: 100%;
+  margin: 0;
+}
+
+body {
+  max-width: 250px;
+  margin: 0 auto;
+  background-color: #ffffff;
+  padding: 0 10px;
+  font-family: "Inter", sans-serif;
+  font-size: 18px;
+}
+
+.flex-box {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  min-height: 100vh;
+}
+
+.top-box {
+  flex: 1;
+}
+
+img {
+  max-width: 180px;
+  display: block;
+  margin: 0 auto;
+}
+
+#chore-input {
+  background-color: #eeeeee;
+  border: 0;
+  padding: 8px;
+  border-radius: 8px;
+  font-size: 18px;
+  text-align: center;
+  font-family: inherit;
+  color: #342a2a;
+  width: 100%;
+  box-sizing: border-box;
+  margin: 10px 0;
+}
+
+.input-buttons {
+  text-align: right;
+}
+
+button {
+  border: 0;
+  font-size: 18px;
+  text-align: center;
+  font-family: inherit;
+  padding: 8px;
+  border-radius: 8px;
+}
+
+.add-color {
+  display: block;
+  width: 100%;
+  background-color: #b65a73;
+  color: #fff;
+  margin-bottom: 20px;
+}
+
+.add-color:hover {
+  background-color: #b84a67;
+}
+
+#chores-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+}
+.item {
+  flex: 1 1 auto;
+  box-shadow: 1px 2px 3px #beb5b8;
+}
+
+.bottom-box {
+  /* margin-top: auto; */
+}
+
+.delete-all-color {
+  color: #797274;
+  background-color: transparent;
+  padding: 0px;
+  border-radius: 0;
+  border: none;
+  margin-bottom: 20px;
+}
+
+.delete-all-color:hover {
+  color: #62454d;
+}
+
+button:hover {
+  cursor: pointer;
+}
