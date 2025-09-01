@@ -88,9 +88,12 @@ button {
   margin-bottom: 20px;
 }
 
-#add-button:active,
-#items-list:active {
-  background-color: #b65a73;
+#add-button:active {
+  background-color: #aa536a;
+}
+
+.item:active {
+  background-color: #dedddd;
 }
 
 #delete-all-button:active {

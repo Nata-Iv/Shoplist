@@ -37,6 +37,7 @@ addButton.addEventListener("click", function () {
   if (item) {
     push(referenceInDb, item);
     itemInput.value = "";
+    itemInput.focus();
   }
 });
 
