@@ -17,7 +17,7 @@ body {
   display: flex;
   flex-direction: column;
   text-align: center;
-  min-height: 100vh;
+  height: 100vh;
 }
 
 .top-box {
@@ -30,7 +30,7 @@ img {
   margin: 0 auto;
 }
 
-#chore-input {
+#item-input {
   background-color: #eeeeee;
   border: 0;
   padding: 8px;
@@ -49,6 +49,9 @@ img {
 }
 
 button {
+  -webkit-tap-highlight-color: transparent;
+  -moz-tap-highlight-color: transparent;
+  outline: none;
   border: 0;
   font-size: 18px;
   text-align: center;
@@ -57,7 +60,7 @@ button {
   border-radius: 8px;
 }
 
-.add-color {
+#add-button {
   display: block;
   width: 100%;
   background-color: #b65a73;
@@ -65,11 +68,7 @@ button {
   margin-bottom: 20px;
 }
 
-.add-color:hover {
-  background-color: #b84a67;
-}
-
-#chores-list {
+#items-list {
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
@@ -80,11 +79,7 @@ button {
   box-shadow: 1px 2px 3px #beb5b8;
 }
 
-.bottom-box {
-  /* margin-top: auto; */
-}
-
-.delete-all-color {
+#delete-all-button {
   color: #797274;
   background-color: transparent;
   padding: 0px;
@@ -93,10 +88,11 @@ button {
   margin-bottom: 20px;
 }
 
-.delete-all-color:hover {
-  color: #62454d;
+#add-button:active,
+#items-list:active {
+  background-color: #b65a73;
 }
 
-button:hover {
-  cursor: pointer;
+#delete-all-button:active {
+  color: #655f61;
 }
